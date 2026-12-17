@@ -5,7 +5,7 @@
 <h1 align="center">Pulso</h1>
 
 <p align="center">A tiny menu bar monitor for Apple Silicon Macs: CPU temperature, CPU and RAM usage, and a colored battery icon.<br>
-Plus one handy extra: quit apps when you click the red X.</p>
+Plus two handy extras: a work timer, and quit apps when you click the red X.</p>
 
 <p align="center">
   <a href="https://pulsoapp.pages.dev">Website</a> · <a href="../../releases/latest">Download</a> · <a href="https://ko-fi.com/vitorsb">Buy me a coffee ☕</a>
@@ -18,10 +18,12 @@ Plus one handy extra: quit apps when you click the red X.</p>
 ## Features
 
 - **Menu bar readout:** CPU temperature, CPU usage and RAM usage in small labeled blocks, plus a battery icon that shows the percentage and changes color (green above 50%, yellow from 21% to 50%, red at 20% and below).
-- **Panel:** temperature cards for the CPU and battery, usage bars, memory pressure (Normal, Warning, Critical), free disk space for your Mac's drive and any external drives (the bar turns orange above 80% full and red above 90%), battery state, cycle count and health, and system uptime.
+- **Panel:** temperature cards for the CPU and battery, usage bars, memory pressure (Normal, Warning, Critical), free disk space for your Mac's drive and any external drives (red when a disk is more than 95% full), battery state, cycle count and health, and system uptime.
+- **Work timer:** a **WORK** block in the menu bar with your time for the day. Start, pause and finish your day from the panel. It works like a clock, so it keeps counting with the screen locked or the Mac asleep, until you stop it. It turns green when you reach your daily goal (4 h by default), and the panel shows your last 7 days.
+- **Timesheet:** every day you worked, with its start and stop times, right inside the panel. Your hours stay on your Mac. Don't need the timer? Turn it off in Settings.
 - **Game Mode timer:** when macOS turns on Game Mode (the rocket in the menu bar), an orange **GAME** block shows how long you've been playing. It turns red with a ⚠️ when the CPU reaches 85 °C or 90% usage. The panel shows the timer and, after you quit the game, how long your last session lasted.
 - **Quit apps with the red X:** when you close an app's last window, Pulso quits the app, like on Windows. Finder is never quit, and an app that is asking "Save changes?" stays open. It also works with apps that draw their own window buttons, like Steam. This option is off by default, lives in Settings (the gear) and needs Accessibility permission.
-- **Choose what you see:** the gear in the panel opens Settings, with a switch for each item in the menu bar (Game Mode timer, CPU temperature, CPU usage, RAM usage, battery) and each panel section. Your choices are remembered.
+- **Choose what you see:** the gear in the panel opens Settings, with a switch for each item in the menu bar (Game Mode timer, CPU temperature, CPU usage, RAM usage, battery, work timer) and each panel section. Your choices are remembered.
 - **Smooth opening:** the menu bar panel fades in and drops down slightly, like other Mac menus.
 - **Resizable panel window:** drag the bottom edge to make it shorter and scroll the rest with the trackpad.
 - **Open at login.**
